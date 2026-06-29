@@ -340,7 +340,7 @@ Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
 ## Contact
 
-**Maneet Gupta** — First-year B.Sc. (Hons.) Statistics, University of Delhi
+**Maneet Gupta**
 
 [![GitHub](https://img.shields.io/badge/GitHub-maneet--999-181717?style=flat-square&logo=github)](https://github.com/maneet-999)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maneet--gupta999-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/maneet-gupta999)
