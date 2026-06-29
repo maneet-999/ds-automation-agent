@@ -62,27 +62,27 @@ Built out of frustration with doing the same profiling-cleaning loop by hand on 
 <table>
   <tr>
     <td align="center">
-      <img src="assets/screenshots/summary.png" width="420" alt="Summary Tab" /><br/>
+      <img src="assets/summary.png" width="420" alt="Summary Tab" /><br/>
       <sub><b>Summary Tab — key metrics, health score, and data insights</b></sub>
     </td>
     <td align="center">
-      <img src="assets/screenshots/data_profile.png" width="420" alt="Data Profile Tab" /><br/>
+      <img src="assets/data_profile.png" width="420" alt="Data Profile Tab" /><br/>
       <sub><b>Data Profile — column types, null %, unique counts, flags</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/screenshots/transforms.png" width="420" alt="Transforms Tab" /><br/>
+      <img src="assets/transforms.png" width="420" alt="Transforms Tab" /><br/>
       <sub><b>Transforms — full audit log of every cleaning action applied</b></sub>
     </td>
     <td align="center">
-      <img src="assets/screenshots/ml_guidance.png" width="420" alt="ML Guidance Tab" /><br/>
+      <img src="assets/ml_guidance.png" width="420" alt="ML Guidance Tab" /><br/>
       <sub><b>ML Guidance — task classification and model recommendations</b></sub>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
-      <img src="assets/screenshots/charts.png" width="860" alt="Charts Tab" /><br/>
+      <img src="assets/charts.png" width="860" alt="Charts Tab" /><br/>
       <sub><b>Charts — auto-generated EDA charts across 6 sections, 30+ chart types</b></sub>
     </td>
   </tr>
@@ -286,7 +286,6 @@ ds-automation-agent/
 │   └── requirements.txt
 │
 ├── assets/                         # screenshots and demo GIF for README
-│   └── screenshots/
 │
 ├── .env.example
 ├── .gitignore
