@@ -19,7 +19,7 @@
 
 <br /><br />
 
-[**Live Demo**](#) &nbsp;·&nbsp; [**Report Bug**](https://github.com/maneet-999/ds-automation-agent/issues) &nbsp;·&nbsp; [**Request Feature**](https://github.com/maneet-999/ds-automation-agent/issues)
+[**Report Bug**](https://github.com/maneet-999/ds-automation-agent/issues) &nbsp;·&nbsp; [**Request Feature**](https://github.com/maneet-999/ds-automation-agent/issues)
 
 </div>
 
